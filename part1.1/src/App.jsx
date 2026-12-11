@@ -16,11 +16,7 @@ const App = () => {
 
       <Header course={course}/>
       
-      <Content name={part1} exercices={exercises1}/>
-      
-      <Content name={part2} exercices={exercises2}/>
-      
-      <Content name={part3} exercices={exercises3}/>
+      <Content name1={part1} exercises1={exercises1} name2={part2} exercises2={exercises2} name3={part3} exercises3={exercises3} />
       
       <Total exercises1={exercises1} exercises2={exercises2} exercises3={exercises3}/>
 

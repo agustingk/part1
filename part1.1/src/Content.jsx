@@ -1,6 +1,13 @@
+import Part from "./Part"
+
 const Content = (props) => {
+    console.log(props)
     return(
-        <p> Name of the part: {props.name}. Exercices in total: {props.exercices}</p>
+        <>
+            <Part name={props.name1} exercises={props.exercises1}/>
+            <Part name={props.name2} exercises={props.exercises2}/>
+            <Part name={props.name3} exercises={props.exercises3}/>
+        </>
     )
 }
 
